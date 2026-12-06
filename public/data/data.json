@@ -117,6 +117,14 @@
   ],
   "be_pro": [
     {
+      "id": 22,
+      "name": "Design Bookmark",
+      "link": "https://designbookmark.com/projects-creatives",
+      "desc": "Design, Resources, Motion.",
+      "category": "be_pro",
+      "logo": "https://img.logo.dev/designbookmark.com?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
+    },
+    {
       "id": 21,
       "name": "Its Nice That",
       "link": "https://www.itsnicethat.com/projects-creatives",
@@ -297,12 +305,29 @@
   ],
   "tools": [
     {
+      "id": 24,
+      "name": "Shotreel",
+      "desc": "Turn your images into video.",
+      "link": "https://shotreel.app/",
+      "category": "tools",
+      "new": true,
+      "logo": "https://img.logo.dev/shotreel.app?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
+    },
+    {
+      "id": 23,
+      "name": "Slidshift",
+      "desc": "Decks worth stealing from.",
+      "link": "https://slidshift.com/",
+      "category": "tools",
+      "new": true,
+      "logo": "https://img.logo.dev/sideshift.com?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
+    },
+    {
       "id": 22,
       "name": "Dither it!",
       "desc": "Free online image dithering tool. Convert images to pixel art.",
       "link": "https://ditherit.com/",
       "category": "tools",
-      "new": true,
       "logo": "https://img.logo.dev/ditherit.com?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
     },
     {
@@ -311,7 +336,6 @@
       "desc": "Motion Design, Color Generator, CSS Tricks, Animations.",
       "link": "https://www.iamsajid.com/",
       "category": "tools",
-      "new": true,
       "logo": "https://img.logo.dev/iamsajid.com?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
     },
     {
@@ -454,6 +478,14 @@
     }
   ],
   "ui_labs": [
+    {
+      "id": 21,
+      "name": "designs UI",
+      "link": "https://designs.here",
+      "desc": "Good designs. Yours to use.",
+      "category": "ui_components",
+      "logo": "https://img.logo.dev/designs.here?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
+    },
     {
       "id": 20,
       "name": "Opensource UI",
@@ -609,6 +641,24 @@
     }
   ],
   "web_design": [
+    {
+      "id": 27,
+      "name": "Landdding",
+      "desc": "Inspirational website designs, from the best designers.",
+      "link": "https://landdding.com/",
+      "category": "design_ideas",
+      "new": true,
+      "logo": "https://img.logo.dev/landdding.com/?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
+    },
+    {
+      "id": 26,
+      "name": "Modulify templates",
+      "desc": "Free templates, ready to clone.",
+      "link": "https://modulify.ai/templates",
+      "category": "design_ideas",
+      "new": true,
+      "logo": "https://img.logo.dev/modulify.ai/?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
+    },
     {
       "id": 25,
       "name": "Gems Design",
@@ -795,6 +845,15 @@
   ],
   "animation": [
     {
+      "id": 13,
+      "name": "Motion in",
+      "desc": "Motion that stops the scroll.",
+      "link": "https://motionin.design/",
+      "category": "animations",
+      "logo": "https://img.logo.dev/motionin.design?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true",
+      "new": true
+    },
+    {
       "id": 12,
       "name": "Animos",
       "desc": "Showcase your design in Motion.",
@@ -903,6 +962,15 @@
     }
   ],
   "icons": [
+    {
+      "id": 11,
+      "name": "neaticons",
+      "desc": "Every icon your product needs. And they move.",
+      "link": "https://neaticons.com",
+      "category": "svg_icons",
+      "new": true,
+      "logo": "https://img.logo.dev/neaticons.com?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
+    },
     {
       "id": 10,
       "name": "3dIcons",
