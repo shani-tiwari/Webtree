@@ -117,54 +117,6 @@
   ],
   "be_pro": [
     {
-      "id": 22,
-      "name": "Design Bookmark",
-      "link": "https://designbookmark.com/projects-creatives",
-      "desc": "Design, Resources, Motion.",
-      "category": "be_pro",
-      "logo": "https://img.logo.dev/designbookmark.com?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
-    },
-    {
-      "id": 21,
-      "name": "Its Nice That",
-      "link": "https://www.itsnicethat.com/projects-creatives",
-      "desc": "Daily Design Inspiration.",
-      "category": "be_pro",
-      "logo": "https://img.logo.dev/www.itsnicethat.com?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
-    },
-    {
-      "id": 20,
-      "name": "Designer Daily",
-      "link": "https://www.designer-daily.com/",
-      "desc": "Daily Design Inspiration.",
-      "category": "be_pro",
-      "logo": "https://img.logo.dev/www.designer-daily.com?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
-    },
-    {
-      "id": 19,
-      "name": "The Inspiration Grid",
-      "link": "https://theinspirationgrid.com/",
-      "desc": "Daily Design Inspiration.",
-      "category": "be_pro",
-      "logo": "https://img.logo.dev/theinspirationgrid.com?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
-    },
-    {
-      "id": 18,
-      "name": "Creative Boom",
-      "link": "https://www.creativeboom.com/",
-      "desc": "graphic design, branding, logo design, typography and packaging.",
-      "category": "be_pro",
-      "logo": "https://img.logo.dev/www.creativeboom.com?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
-    },
-    {
-      "id": 17,
-      "name": "Trazo",
-      "link": "https://trazo.akoder.xyz/",
-      "desc": "Hand Drawn crayon stickers for the web.",
-      "category": "be_pro",
-      "logo": "https://img.logo.dev/trazo.akoder.xyz?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
-    },
-    {
       "id": 16,
       "name": "Designeer",
       "link": "https://designeer.xyz/",
@@ -179,14 +131,6 @@
       "desc": "Resources free for developers.",
       "category": "be_pro",
       "logo": "https://img.logo.dev/free-for.dev/?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
-    },
-    {
-      "id": 14,
-      "name": "Gauge UI",
-      "link": "https://gauge-ui.dev/",
-      "desc": "Build any gauge you can imagine.",
-      "category": "be_pro",
-      "logo": "https://img.logo.dev/gauge-ui.dev/?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
     },
     {
       "id": 13,
@@ -305,13 +249,21 @@
   ],
   "tools": [
     {
-      "id": 24,
+      "id": 25,
       "name": "Shotreel",
       "desc": "Turn your images into video.",
       "link": "https://shotreel.app/",
       "category": "tools",
       "new": true,
       "logo": "https://img.logo.dev/shotreel.app?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
+    },
+    {
+      "id": 24,
+      "name": "Design Bookmark",
+      "link": "https://designbookmark.com",
+      "desc": "Design, Resources, Motion.",
+      "category": "tools",
+      "logo": "https://img.logo.dev/designbookmark.com?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
     },
     {
       "id": 23,
@@ -481,7 +433,7 @@
     {
       "id": 21,
       "name": "designs UI",
-      "link": "https://designs.here",
+      "link": "https://designs.here/designs/",
       "desc": "Good designs. Yours to use.",
       "category": "ui_components",
       "logo": "https://img.logo.dev/designs.here?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
@@ -635,7 +587,7 @@
       "id": 12,
       "name": "REUI",
       "desc": "Supercharge your shadcn projects with a free collection of premium-quality components.",
-      "link": "https://reui.io",
+      "link": "https://reui.io/components",
       "category": "ui_components",
       "logo": "https://img.logo.dev/reui.io?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
     }
@@ -962,6 +914,14 @@
     }
   ],
   "icons": [
+    {
+      "id": 12,
+      "name": "Trazo",
+      "link": "https://trazo.akoder.xyz/",
+      "desc": "Hand Drawn crayon stickers for the web.",
+      "category": "svg_icons",
+      "logo": "https://img.logo.dev/trazo.akoder.xyz?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
+    },
     {
       "id": 11,
       "name": "neaticons",
@@ -1455,6 +1415,14 @@
   ],
   "illustration": [
     {
+      "id": 13,
+      "name": "Isometic Studio",
+      "link": "https://www.isometic.studio/",
+      "desc": "3D isometric illustrations for websites.",
+      "category": "illustrations",
+      "logo": "https://img.logo.dev/isometic.studio?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
+    },
+    {
       "id": 1,
       "name": "UnDraw",
       "link": "https://undraw.co/",
@@ -1733,6 +1701,16 @@
       "link": "https://pages.github.com",
       "category": "deployment",
       "logo": "https://img.logo.dev/github.com?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
+    }
+  ],
+  "submit": [
+    {
+      "id": 1,
+      "name": "Its Nice That",
+      "link": "https://www.itsnicethat.com/projects-creatives",
+      "desc": "Daily Design Inspiration.",
+      "category": "design_ideas",
+      "logo": "https://img.logo.dev/www.itsnicethat.com?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
     }
   ]
 }
