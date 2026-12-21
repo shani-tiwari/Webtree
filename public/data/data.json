@@ -594,6 +594,15 @@
   ],
   "web_design": [
     {
+      "id": 28,
+      "name": "Wall of Portfolios",
+      "desc": "Discover curated work from the world's top designers",
+      "link": "https://www.wallofportfolios.in/",
+      "category": "design_ideas",
+      "new": true,
+      "logo": "https://img.logo.dev/www.wallofportfolios.in/?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
+    },
+    {
       "id": 27,
       "name": "Landdding",
       "desc": "Inspirational website designs, from the best designers.",
@@ -1705,11 +1714,60 @@
   ],
   "submit": [
     {
+      "id": 7,
+      "name": "Recent",
+      "desc": "A daily curation of exceptional design, websites and tools.",
+      "link": "https://recent.design/",
+      "category": "submit",
+      "new": true,
+      "logo": "https://img.logo.dev/recent.design?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
+    },
+    {
+      "id": 6,
+      "name": "CTA.gallery",
+      "desc": "The Best Call-to-Action (CTA) Design Inspiration.",
+      "link": "https://www.cta.gallery/",
+      "category": "submit",
+      "logo": "https://img.logo.dev/cta.gallery?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
+    },
+    {
+      "id": 5,
+      "name": "Saaspo",
+      "desc": "The best SaaS web design inspiration.",
+      "link": "https://saaspo.com/",
+      "category": "submit",
+      "logo": "https://img.logo.dev/saaspo.com?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
+    },
+    {
+      "id": 4,
+      "name": "Dark Design",
+      "desc": " Hand Picked website from the dark side.",
+      "link": "https://www.dark.design/",
+      "category": "submit",
+      "logo": "https://img.logo.dev/dark.design?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
+    },
+    {
+      "id": 3,
+      "name": "Minimal",
+      "desc": "For the love of beautiful & functional websites.",
+      "link": "https://minimal.gallery/",
+      "category": "submit",
+      "logo": "https://img.logo.dev/minimal.gallery/?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
+    },
+    {
+      "id": 2,
+      "name": "Seesaw",
+      "desc": "Platform for discovering and sharing innovative web designs and ideas.",
+      "link": "https://seesaw.website",
+      "category": "submit",
+      "logo": "https://img.logo.dev/seesaw.website?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
+    },
+    {
       "id": 1,
       "name": "Its Nice That",
       "link": "https://www.itsnicethat.com/projects-creatives",
       "desc": "Daily Design Inspiration.",
-      "category": "design_ideas",
+      "category": "submit",
       "logo": "https://img.logo.dev/www.itsnicethat.com?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
     }
   ]
