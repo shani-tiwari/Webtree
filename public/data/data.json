@@ -594,6 +594,24 @@
   ],
   "web_design": [
     {
+      "id": 30,
+      "name": "Portfolios here",
+      "desc": "Showcase of the best portfolios from .",
+      "link": "https://portfolios.here/",
+      "category": "design_ideas",
+      "new": true,
+      "logo": "https://img.logo.dev/portfolios.here?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
+    },
+    {
+      "id": 29,
+      "name": "Landing Love",
+      "desc": "Showcase of the best 2358 Animation Websites.",
+      "link": "https://landing.love/",
+      "category": "design_ideas",
+      "new": true,
+      "logo": "https://img.logo.dev/landing.love?token=pk_HOUkAlGxQZ6k23y1WiUE5A&retina=true"
+    },
+    {
       "id": 28,
       "name": "Wall of Portfolios",
       "desc": "Discover curated work from the world's top designers",
